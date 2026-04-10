@@ -1,4 +1,4 @@
-public class HelloApp {
+public class uc2_HelloApp {
     public static void main(String[] args) {
         // Directly access the first command-line argument
         String name = args[0];
@@ -6,4 +6,4 @@ public class HelloApp {
         // Display greeting
         System.out.println("Hello, " + name + "!");
     }
-}git
+}g
